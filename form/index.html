@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<link rel="stylesheet" href="index.css">
+
+<body>
+    
+
+<!-- VALIDATION BY JAVA SCRIPT - FORM VALIDATION FORM KO VALIDATE KRNA -->
+ <!-- submit par jb bhi koi click krega toh submit par onclick krke function chlayenge and return validation krnege so that submit hokr refrsh na ho page otherwise error show hi nhi ho payega -->
+
+<form>
+
+    <p id="errname"></p>
+Enter Name: <input type="text" id="name"> <br> <br>
+
+   <p id="errnum"></p>
+Enter Number: <input type="text" id="num"> <br> <br>
+
+   <p id="erremail"></p>
+Enter Email: <input type="text" id="email"> <br> <br>
+
+   <p id="errpass"></p>
+Enter Password: <input type="text" id="pass"> <br> <br>
+
+   <p id="errcpass"></p>
+Enter Cpass: <input type="text" id="cpass"> <br> <br>
+
+<input type="submit" onclick="return validation()"> 
+
+<!-- // return validation means - page refrsh na ho jaaye poori value enter krne ke baad hi submit hona chahiye na ki w/o value hi submit ho jaye and read krlu  -->
+
+
+</form>
+
+
+
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>
